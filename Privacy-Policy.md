@@ -1,13 +1,21 @@
 # Privacy Policy
 
-### Last Updated: Jul 9, 2023
+***Effective as of Jul 9, 2023*** 
 
-This policy applies to all information collected by the ikalendar2 ("Application") apps for iPhone, iPad, Mac and any other devices or platforms.
+This privacy policy (the "Policy") explains the privacy practices of the developer ("we", "us", or "our") concerning the ikalendar2 application (the "App") for iPhone, iPad, Mac and any other devices or platforms.
 
-### Modification of Agreement
+## 1. Information We Collect
 
-We reserve the right to change or modify any of the terms and conditions contained in this Agreement at any time, in its sole discretion, by posting any changes at https://github.com/zhang13music/Ikalendar2/wiki/Privacy-Policy (or such other URL that we may produce from time to time). Your continued use of any part of the Application following the posting of such changes or modifications will constitute your acceptance of such changes or modifications.
+We do not collect any personal data or non-personal data through the App. The App does not have any features or functionalities that involve the collection, use, or disclosure of your information.
 
-## Types of Data Collected
+## 2. Third-Party Services
 
-The Application does not collect any data.
+The App does not incorporate any third-party services that may collect information about you.
+
+## 3. Your Acceptance of The Policy
+
+Your continued use of the App will be deemed your acceptance of the Policy.
+
+## 4. Changes to The Policy
+
+We reserve the right to change or modify any of the terms and conditions contained in the Policy, in its sole discretion, by posting any changes at this current page (https://github.com/zhang13music/Ikalendar2/wiki/Privacy-Policy). Your continued use of any part of the App following the posting of such changes or modifications will constitute your acceptance of such changes or modifications.
