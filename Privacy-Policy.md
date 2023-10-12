@@ -18,4 +18,4 @@ Your continued use of the App will be deemed your acceptance of the Policy.
 
 ## 4. Changes to The Policy
 
-We reserve the right to change or modify any of the terms and conditions contained in the Policy, in its sole discretion, by posting any changes at this current page (https://github.com/zhang13music/Ikalendar2/wiki/Privacy-Policy). Your continued use of any part of the App following the posting of such changes or modifications will constitute your acceptance of such changes or modifications.
+We reserve the right to change or modify any of the terms and conditions contained in the Policy, in its sole discretion, by posting any changes at this current page (https://github.com/notbd/Ikalendar2/wiki/Privacy-Policy). Your continued use of any part of the App following the posting of such changes or modifications will constitute your acceptance of such changes or modifications.
